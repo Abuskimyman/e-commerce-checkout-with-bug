@@ -1,0 +1,7 @@
+2026-02-05 15:05:50,020 - INFO - Starting checkout process
+2026-02-05 15:29:09,567 - INFO - Checkout started
+2026-02-05 15:30:01,650 - INFO - Calculating total price...
+2026-02-05 15:30:01,651 - INFO - Cart items: [100, 200, 300]
+2026-02-05 15:30:01,651 - INFO - Total before discount: 600
+2026-02-05 15:30:01,652 - INFO - Discount calculated (BUGGY): 30.0
+2026-02-05 15:30:01,652 - INFO - Final total after discount: 570.0
